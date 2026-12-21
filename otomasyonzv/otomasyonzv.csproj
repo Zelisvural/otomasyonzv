@@ -1,0 +1,80 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>otomasyonzv</RootNamespace>
+    <AssemblyName>otomasyonzv</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <NoWarn>CS0618</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="11.0.1" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="MusteriForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MusteriForm.Designer.cs">
+      <DependentUpon>MusteriForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="AnaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AnaForm.Designer.cs">
+      <DependentUpon>AnaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Formlar\UrunForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formlar\UrunForm.Designer.cs">
+      <DependentUpon>UrunForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Formlar\KategoriForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formlar\KategoriForm.Designer.cs">
+      <DependentUpon>KategoriForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Formlar\MarkaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formlar\MarkaForm.Designer.cs">
+      <DependentUpon>MarkaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Formlar\CalisanForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formlar\CalisanForm.Designer.cs">
+      <DependentUpon>CalisanForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Formlar\SatisForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formlar\SatisForm.Designer.cs">
+      <DependentUpon>SatisForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Formlar\FiyatForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formlar\FiyatForm.Designer.cs">
+      <DependentUpon>FiyatForm.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+</Project>
