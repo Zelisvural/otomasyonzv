@@ -209,6 +209,7 @@ namespace otomasyonzv
             this.btnCikis.UseVisualStyleBackColor = false;
             this.btnCikis.Click += new System.EventHandler(this.btnCikis_Click);
 
+            this.pnlIcerik.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right)));
             this.pnlIcerik.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(247)))), ((int)(((byte)(243)))), ((int)(((byte)(252)))));
             this.pnlIcerik.Controls.Add(this.pnlFormHost);
             this.pnlIcerik.Location = new System.Drawing.Point(0, 126);
@@ -231,8 +232,9 @@ namespace otomasyonzv
             this.Controls.Add(this.pnlIcerik);
             this.Controls.Add(this.pnlMenu);
             this.Controls.Add(this.pnlUst);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable;
+            this.MaximizeBox = true;
+            this.MinimumSize = new System.Drawing.Size(900, 620);
             this.Name = "AnaForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Gratis";
